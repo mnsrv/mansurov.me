@@ -1,39 +1,9 @@
 [
   {
-    "image": "pelago-commuter-rack-aluminum-m-black.jpg",
-    "brand": "Pelago",
-    "title": "Commuter Front Rack",
-    "link": "https://pelagobicycles.com/commuter-front-rack-aluminium-medium/"
-  },
-  {
-    "image": "sonos-sub-mini.png",
-    "brand": "Sonos",
-    "title": "Sub Mini",
-    "link": "https://www.sonos.com/pl-pl/shop/sub-mini"
-  },
-  {
-    "image": "clair-obscur-expedition-33-ps5.png",
-    "brand": "PS5",
-    "title": "Clair Obscur: Expedition 33",
-    "link": "https://perfectblue.pl/produkt/gra-ps5-clair-obscur-expedition-33/"
-  },
-  {
     "image": "lofree-flow-light84-marble.png",
     "brand": "Lofree",
     "title": "Flow Lite84",
     "link": "https://www.lofree.co/products/flow-lite84-mechanical-keyboard?variant=46080169083099"
-  },
-  {
-    "image": "mizuno-wave-rider-29-gtx-2.png",
-    "brand": "Mizuno",
-    "title": "Wave Rider GTX 2",
-    "link": "https://emea.mizuno.com/eu/pl-pl/wave-rider-gtx-2/J1GC247902.html"
-  },
-  {
-    "image": "TX-02-banner.svg",
-    "brand": "U.S. Graphics Company",
-    "title": "Berkeley Mono",
-    "link": "https://usgraphics.com/products/berkeley-mono"
   },
   {
     "image": "henson-al13.png",
@@ -42,21 +12,27 @@
     "link": "https://hensonshaving.com/products/henson-al13-in-aircraft-aluminum"
   },
   {
-    "image": "dji-osmo-pocket-3.png",
+    "image": "mac-mini-m6.webp",
+    "brand": "Apple",
+    "title": "Mac mini M6",
+    "link": "https://www.apple.com/pl/shop/buy-mac/mac-mini/czip-m6-12%E2%80%91rdzeniowe-cpu-12%E2%80%91rdzeniowe-gpu-pami%C4%99%C4%87-ram-16-gb-pami%C4%99%C4%87-masowa-256gb"
+  },
+  {
+    "image": "sonos-sub-mini.png",
+    "brand": "Sonos",
+    "title": "Sub Mini",
+    "link": "https://www.sonos.com/pl-pl/shop/sub-mini"
+  },
+  {
+    "image": "dji-osmo-nano.png",
     "brand": "DJI",
-    "title": "Osmo Pocket 3",
-    "link": "https://store.dji.com/pl/product/osmo-pocket-3"
+    "title": "Osmo Nano",
+    "link": "https://store.dji.com/pl/product/osmo-nano?vid=198892"
   },
   {
-    "image": "lezyne-macro-drive-1400-front.png",
-    "brand": "Lezyne",
-    "title": "MACRO DRIVE 1400+ FRONT",
-    "link": "https://ride.lezyne.com/collections/led-front-bike-lights-see/products/macro-drive-1400-plus-led-front-bike-light"
-  },
-  {
-    "image": "sony-wh1000xm4s.webp",
+    "image": "sony-wh1000xm4c.png",
     "brand": "Sony",
-    "title": "WH-1000XM4",
-    "link": "https://www.sony.pl/electronics/sluchawki-palak-na-glowe/wh-1000xm4/buy/wh1000xm4s.ce7"
+    "title": "WH-1000XM4C",
+    "link": "https://www.sony.pl/headphones/products/wh-1000xm4c?locale=pl_PL&sku=wh1000xm4cs.ce7"
   }
 ]
