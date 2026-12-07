@@ -23,6 +23,12 @@ layout: "base.liquid"
   </div>
 
   <div class="col-12">
+    {% if books.toRead.size > 0 %}<section>
+    <h4>To read</h4>
+    {% for book in books.toRead %}
+    {% if book.link %}<a href="{{ book.link }}" target="_blank">{{ book.title }}</a>{% else %}{{ book.title }}{% endif %} <i>{{ book.author }}</i>{% if book.note %} — {{ book.note }}{% endif %}
+    {% endfor %}</section>
+    {% endif %}
     {% for item in books.byYear %}<section>
     <h4>{{ item.key }}</h4>
     {% for book in item.values %}

@@ -910,6 +910,21 @@ const books = [
   },
 ]
 
+// Books to read next, in order
+const toRead = [
+  {
+    title: 'Exhalation: Stories',
+    author: 'Ted Chiang',
+    link: 'https://www.goodreads.com/book/show/41160292-exhalation',
+    note: 'English stepping stone: simple language, short stories',
+  },
+  {
+    title: 'Airport',
+    author: 'Arthur Hailey',
+    note: 'English stepping stone: easy page-turner',
+  },
+]
+
 function groupByArray(xs, key) {
   return xs.reduce(function (rv, x) {
     let v = key instanceof Function ? key(x) : x[key]
@@ -937,6 +952,7 @@ export default function () {
   return {
     byYear,
     list: books,
+    toRead,
     noSpine: books.filter(b => !b.image).length,
     noCover: books.filter(b => !b.cover).length,
   }
