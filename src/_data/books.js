@@ -1,5 +1,14 @@
 const books = [
   {
+    title: 'Смерть Ивана Ильича',
+    author: 'Лев Толстой',
+    rating: 4,
+    date: '2026-11-19',
+    image: 'bs-smert-ivana-ilicha.jpg',
+    cover: 'bc-smert-ivana-ilicha.jpg',
+    height: '6.5',
+  },
+  {
     title: 'Odyssey',
     author: 'Stephen Fry',
     rating: 3,
