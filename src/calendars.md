@@ -9,24 +9,7 @@ preloads:
 
 <h2>2027 year calendar A2</h2>
 <hr />
-<div class="columns mb-3">
-  <div class="col">
-    <div class="image-preview" style="background-image:url('/images/2027-slice.png')"></div>
-    <p>Download PDF</p>
-    <p class="downloads">
-      <a href="/files/2027-A2-en.pdf" download="2027-A2-en.pdf" target="_blank" class="btn" lang="en" data-umami-event="PDF Download" data-umami-event-file="2027-A2-en">English</a>
-      <a href="/files/2027-A2-es.pdf" download="2027-A2-es.pdf" target="_blank" class="btn" lang="es" data-umami-event="PDF Download" data-umami-event-file="2027-A2-es">Español</a>
-      <a href="/files/2027-A2-pt.pdf" download="2027-A2-pt.pdf" target="_blank" class="btn" lang="pt" data-umami-event="PDF Download" data-umami-event-file="2027-A2-pt">Português</a>
-      <a href="/files/2027-A2-pl.pdf" download="2027-A2-pl.pdf" target="_blank" class="btn" lang="pl" data-umami-event="PDF Download" data-umami-event-file="2027-A2-pl">Polski</a>
-      <a href="/files/2027-A2-ru.pdf" download="2027-A2-ru.pdf" target="_blank" class="btn" lang="ru" data-umami-event="PDF Download" data-umami-event-file="2027-A2-ru">Русский</a>
-      <a href="/files/2027-A2-sah.pdf" download="2027-A2-sah.pdf" target="_blank" class="btn" lang="sah" data-umami-event="PDF Download" data-umami-event-file="2027-A2-sah">Саха тыла</a>
-    </p>
-    <p class="print-hint">Recommended: A2 matte paper, 170 g/m²</p>
-  </div>
-  <div class="col">
-    <img class="img-card" src="/images/2027-year-calendar-A2.jpg" alt="2027 year calendar A2" />
-  </div>
-</div>
+{% include 'calendar-2027.liquid' %}
 
 <h2>2026 year calendar A2</h2>
 <hr />
@@ -34,13 +17,9 @@ preloads:
   <div class="col">
     <p>inspired by <a href="https://en.wikipedia.org/wiki/International_Fixed_Calendar" target="_blank">International Fixed Calendar</a></p>
     <div class="image-preview" style="background-image:url('/images/2026-slice.png')"></div>
-    <p><a id="pdf-download" href="/files/2026-A2.pdf" download="2026-A2.pdf" target="_blank" class="btn" data-umami-event="PDF Download">
-      Download PDF 
-    </a></p>
-    <p class="print-hint">Recommended: A2 matte paper, 170 g/m²</p>
   </div>
   <div class="col">
-    <img id="calendar-image" class="img-card" src="/images/2026-year-calendar-A2.jpg" alt="2026 year calendar A2" />
+    <img class="img-card" src="/images/2026-year-calendar-A2.jpg" alt="2026 year calendar A2" />
   </div>
 </div>
 
@@ -109,28 +88,3 @@ preloads:
     <img class="img-card" src="/images/2020-month-calendar-A4.jpg" alt="2020 month calendar A4" />
   </div>
 </div>
-
-<style>
-  .image-preview {
-    max-width: 350px;
-    height: 82px;
-    background-size: contain;
-    background-repeat: no-repeat;
-    margin-bottom: 1rem;
-  }
-
-  .downloads {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-  }
-
-  .print-hint {
-    margin-top: 0.5rem;
-    opacity: 0.5;
-    font-size: 14px;
-  }
-  .print-hint i {
-    font-style: italic;
-  }
-</style>

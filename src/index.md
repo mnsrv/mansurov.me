@@ -13,6 +13,10 @@ templateEngineOverride: liquid
 <hr />
 <p class="mb-4">Building personal movie explorer – <a href="https://moviecast.mansurov.me" target="_blank" class="icon-link" data-link="moviecast">MovieCast</a></p>
 
+<h2>2027 year calendar A2</h2>
+<hr />
+{% include 'calendar-2027.liquid', allCalendars: true %}
+
 <!-- <h2><a href="/books">Books</a></h2>
 <hr />
 <div class="columns mb-3">

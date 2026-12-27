@@ -269,6 +269,29 @@ blockquote {
   box-shadow: 2px 2px #ddd;
 }
 
+.image-preview {
+  max-width: 350px;
+  height: 82px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-bottom: 1rem;
+}
+
+.downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.print-hint {
+  margin-top: 0.5rem;
+  opacity: 0.5;
+  font-size: 14px;
+}
+.print-hint i {
+  font-style: italic;
+}
+
 .book-card {
   padding-left: 1.5rem;
   padding-right: 1.5rem;
