@@ -7,7 +7,7 @@ Personal site of Sasha Mansurov. Eleventy 3 (ESM), Liquid layouts, Markdown page
 - Solo project: commit and push straight to `main`, no feature branches or PRs.
 - Deploy is automatic: Cloudflare Workers Builds (configured in the Cloudflare dashboard, not in this repo) builds and deploys every push to `main`. Don't run `npm run deploy` unless asked.
 - `npm start` — dev server; `npm run build` — build into `public/`.
-- `vercel.json` is a leftover from old hosting; redirects that matter live in `src/static/_redirects`.
+- Redirects live in `src/static/_redirects`.
 - `main` has a ruleset blocking force pushes and deletion: never rewrite pushed history.
 
 ## Dependencies

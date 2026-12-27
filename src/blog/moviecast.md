@@ -5,7 +5,7 @@ layout: "post.liquid"
 date: 2024-11-23
 ---
 
-I wanted to build simple movie explorer on iOS for myself [https://moviecast.app](https://moviecast.app)
+I wanted to build simple movie explorer on iOS for myself
 
 - no ads
 - no notifications
