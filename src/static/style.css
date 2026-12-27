@@ -19,6 +19,12 @@
   font-family: 'PT Mono';
   src: url('fonts/pt-mono-v13-cyrillic_latin-regular.woff2');
 }
+/* PT Mono has no "ɯ" (the "saqa tɯla" button), so this one-letter file adds it: PT Mono's own "m", turned */
+@font-face {
+  font-family: 'PT Mono';
+  src: url('fonts/turned-m-mono.woff2');
+  unicode-range: U+026F;
+}
 
 ::selection {
   background: var(--selection-color);
