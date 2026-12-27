@@ -422,23 +422,15 @@ hr + .parks-columns {
   white-space: nowrap;
 }
 .icon-link[data-link]:before {
-  --icon: 1.25rem;
   content: '';
   display: inline-block;
-  width: var(--icon);
-  height: var(--icon);
-  /* centre on the capital letters (0.7em tall), whatever the font's line metrics are */
-  vertical-align: calc((0.7em - var(--icon)) / 2);
+  /* whole pixels keep the edges sharp; -5px centres 20px on the capital letters */
+  width: 20px;
+  height: 20px;
+  vertical-align: -5px;
   margin-right: 6px;
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position-y: center;
-  border-radius: 4px;
-}
-@media (max-width: 720px) {
-  .icon-link[data-link]:before {
-    --icon: 1.5rem;
-  }
+  background-size: cover;
+  border-radius: 25%;
 }
 .icon-link[data-link="variantgroup"]:before {
   background-image: url(/images/variantgroup.png);
