@@ -3,9 +3,30 @@ title: Calendars
 subtitle: I design and print calendar every year
 layout: "base.liquid"
 preloads:
-  - url: /images/2026-year-calendar-A2.jpg
+  - url: /images/2027-year-calendar-A2.jpg
     type: image/jpeg
 ---
+
+<h2>2027 year calendar A2</h2>
+<hr />
+<div class="columns mb-3">
+  <div class="col">
+    <div class="image-preview" style="background-image:url('/images/2027-slice.png')"></div>
+    <p>Download PDF</p>
+    <p class="downloads">
+      <a href="/files/2027-A2-en.pdf" download="2027-A2-en.pdf" target="_blank" class="btn" lang="en" data-umami-event="PDF Download" data-umami-event-file="2027-A2-en">English</a>
+      <a href="/files/2027-A2-es.pdf" download="2027-A2-es.pdf" target="_blank" class="btn" lang="es" data-umami-event="PDF Download" data-umami-event-file="2027-A2-es">Español</a>
+      <a href="/files/2027-A2-pt.pdf" download="2027-A2-pt.pdf" target="_blank" class="btn" lang="pt" data-umami-event="PDF Download" data-umami-event-file="2027-A2-pt">Português</a>
+      <a href="/files/2027-A2-pl.pdf" download="2027-A2-pl.pdf" target="_blank" class="btn" lang="pl" data-umami-event="PDF Download" data-umami-event-file="2027-A2-pl">Polski</a>
+      <a href="/files/2027-A2-ru.pdf" download="2027-A2-ru.pdf" target="_blank" class="btn" lang="ru" data-umami-event="PDF Download" data-umami-event-file="2027-A2-ru">Русский</a>
+      <a href="/files/2027-A2-sah.pdf" download="2027-A2-sah.pdf" target="_blank" class="btn" lang="sah" data-umami-event="PDF Download" data-umami-event-file="2027-A2-sah">Саха тыла</a>
+    </p>
+    <p class="print-hint">Recommended: A2 matte paper, 170 g/m²</p>
+  </div>
+  <div class="col">
+    <img class="img-card" src="/images/2027-year-calendar-A2.jpg" alt="2027 year calendar A2" />
+  </div>
+</div>
 
 <h2>2026 year calendar A2</h2>
 <hr />
@@ -96,6 +117,12 @@ preloads:
     background-size: contain;
     background-repeat: no-repeat;
     margin-bottom: 1rem;
+  }
+
+  .downloads {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
   }
 
   .print-hint {
