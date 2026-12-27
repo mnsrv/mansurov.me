@@ -229,10 +229,13 @@ layout: 'base.liquid'
     white-space: nowrap;
   }
   .icon-link[data-link]:before {
-    content: '\3000';
+    --icon: 1.25rem;
+    content: '';
     display: inline-block;
-    width: 1.25rem;
-    height: 1.25rem;
+    width: var(--icon);
+    height: var(--icon);
+    /* centre on the capital letters (0.7em tall), whatever the font's line metrics are */
+    vertical-align: calc((0.7em - var(--icon)) / 2);
     margin-right: 6px;
     background-size: contain;
     background-repeat: no-repeat;
@@ -241,8 +244,7 @@ layout: 'base.liquid'
   }
   @media (max-width: 720px) {
     .icon-link[data-link]:before {
-      width: 1.5rem;
-      height: 1.5rem;
+      --icon: 1.5rem;
     }
   }
   .icon-link[data-link="variantgroup"]:before {
