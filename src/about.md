@@ -200,8 +200,8 @@ layout: 'base.liquid'
     flex-direction: row;
     gap: 2rem;
   }
-  h3 + .work-block {
-    margin-top: 2rem;
+  hr + .work-block {
+    margin-top: 1rem;
   }
   .work-block:last-child {
     margin-bottom: 0;
@@ -224,51 +224,5 @@ layout: 'base.liquid'
   }
   .work-experience-description {
     margin-top: 0.5rem;
-  }
-  .icon-link {
-    white-space: nowrap;
-  }
-  .icon-link[data-link]:before {
-    --icon: 1.25rem;
-    content: '';
-    display: inline-block;
-    width: var(--icon);
-    height: var(--icon);
-    /* centre on the capital letters (0.7em tall), whatever the font's line metrics are */
-    vertical-align: calc((0.7em - var(--icon)) / 2);
-    margin-right: 6px;
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position-y: center;
-    border-radius: 4px;
-  }
-  @media (max-width: 720px) {
-    .icon-link[data-link]:before {
-      --icon: 1.5rem;
-    }
-  }
-  .icon-link[data-link="variantgroup"]:before {
-    background-image: url(/images/variantgroup.png);
-  }
-  .icon-link[data-link="onesoil"]:before {
-    background-image: url(/images/onesoil.png);
-  }
-  .icon-link[data-link="rocketbank"]:before {
-    background-image: url(/images/rocketbank.png);
-  }
-  .icon-link[data-link="idaproject"]:before {
-    background-image: url(/images/idaproject.png);
-  }
-  .icon-link[data-link="moviecast-ios"]:before {
-    background-image: url(/images/moviecast-ios.png);
-  }
-  .icon-link[data-link="moviecast"]:before {
-    background-image: url(/images/moviecast.png);
-  }
-  .icon-link[data-link="mansurov.me"]:before {
-    background-image: url(/favicon.svg);
-  }
-  .icon-link[data-link="mikha"]:before {
-    background-image: url(/images/mikha.png);
   }
 </style>
