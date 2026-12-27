@@ -89,7 +89,7 @@ layout: 'base.liquid'
     </div>
     <div class="work-experience">
       <div class="work-experience-title">
-        <a href="https://moviecast.mansurov.me" target="_blank" class="icon-link" data-link="moviecast">MovieCast</a>
+        <a href="https://moviecast.club" target="_blank" class="icon-link" data-link="moviecast">moviecast.club</a>
       </div>
       <div class="work-experience-description">
         <i>Astro, PostgreSQL, TMDB</i>

@@ -11,7 +11,7 @@ templateEngineOverride: liquid
 
 <h2>Now</h2>
 <hr />
-<p class="mb-4">Building personal movie explorer – <a href="https://moviecast.mansurov.me" target="_blank" class="icon-link" data-link="moviecast">MovieCast</a></p>
+<p class="mb-4">Building personal movie explorer – <a href="https://moviecast.club" target="_blank" class="icon-link" data-link="moviecast">moviecast.club</a></p>
 
 <h2>2027 year calendar A2</h2>
 <hr />
