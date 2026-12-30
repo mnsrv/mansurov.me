@@ -35,7 +35,10 @@ layout: 'base.liquid'
         <span>Full Stack Engineer at <a href="https://www.variantgroup.com" target="_blank" class="icon-link" data-link="variantgroup">Variant Group</a></span>
       </div>
       <div class="work-experience-description">
-        <i>TypeScript, React, Node.js, Turborepo, Langfuse</i>
+        <i>TypeScript, React, Next.js, Node.js, Turborepo, Typesense, Langfuse</i>
+      </div>
+      <div class="work-experience-description">
+        <a href="/blog/how-i-work-with-ai">How I work with AI</a>
       </div>
     </div>
   </div>
