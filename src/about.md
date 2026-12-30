@@ -32,7 +32,7 @@ layout: 'base.liquid'
     </div>
     <div class="work-experience">
       <div class="work-experience-title">
-        <span>Senior Full-stack Engineer at <a href="https://www.variantgroup.com" target="_blank" class="icon-link" data-link="variantgroup">Variant Group</a></span>
+        <span>Full Stack Engineer at <a href="https://www.variantgroup.com" target="_blank" class="icon-link" data-link="variantgroup">Variant Group</a></span>
       </div>
       <div class="work-experience-description">
         <i>TypeScript, React, Node.js, Turborepo, Langfuse</i>
