@@ -12,7 +12,7 @@
   "author": "Sasha Mansurov",
   "license": "MIT",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-fetch": "^6.0.1",
     "chess.js": "^1.4.0",
     "chessground": "^9.2.1",
@@ -27,8 +27,8 @@
   "private": true,
   "devDependencies": {
     "@11ty/eleventy-navigation": "^1.0.5",
-    "@11ty/eleventy-plugin-rss": "^3.1.0",
-    "wrangler": "^4.160.0"
+    "@11ty/eleventy-plugin-rss": "^4.0.1",
+    "wrangler": "^4.177.0"
   },
   "allowScripts": {
     "workerd": true
